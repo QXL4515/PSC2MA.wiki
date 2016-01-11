@@ -2,7 +2,7 @@
 
 
 ## Manual on PSC2MA with SmartHome Example               
-This manual is about how to use the PSC2MA tool we have developed to automatically generate Multi-Valued monitors for OSGi applications. We are going to show you step by step on how to generate a Multi-Valued Automata basied on the .psc file you have designed, and to generate the AOP codes with the Multi-Valued Automata created before. The manual is structured as follows : step 1 to step 5 describe how to draw a .psc file; step 3 is the operation to generate Multi-Valued Automata; step 4 transforms the Multi-Valued Automata into AspectJ codes.
+This manual is about how to use the PSC2MA tool we have developed to automatically generate monitors called Multi--valued Automata (MA) for OSGi applications. We are going to show you step by step on how to generate a Multi-Valued Automata basied on the .psc file you have designed, and to generate the AOP codes with the Multi-Valued Automata created before. The manual is structured as follows : step 1 to step 5 describe how to draw a .psc file; step 3 is the operation to generate Multi-Valued Automata; step 4 transforms the Multi-Valued Automata into AspectJ codes.
 ### Step1:New a project file
 
 Let’s open the application and create a new project to save the .psc file, here we use the name SmartHome. Then, create a .psc file named 'SmartHome' in the project SmartHome.  
