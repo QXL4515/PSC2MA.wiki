@@ -4,15 +4,16 @@
 ## Manual on PSC2MA with SmartHome Example               
 This manual is about how to use the PSC2MA tool we have developed to automatically generate monitors called Multi--valued Automata (MA) for OSGi applications. We are going to show you step by step on how to generate a MA basied on the .psc file you have designed, and to generate the AOP codes with the MA created before. The manual is structured as follows : Step 1 to step 2 describe how to draw a .psc file; Step 3 is the operation to generate MA; Step 4 transforms the MA into AspectJ codes.
 
-### Step1: Creating a project file
+### Step 1: Creating a project file
 
 Let’s open the application and create a new project to save the .psc file, here we use the running exmaple SmartHome. Then, a .psc file is created named 'SmartHome' in the project SmartHome.  
 
 ![ Figure 1 new a application](https://raw.githubusercontent.com/QXL4515/image/master/1.png)
 
 ![ Figure 2 new a psc file named SmartHome](https://raw.githubusercontent.com/QXL4515/image/master/2.png)
-### Step2:Draw the bundles
-Design the .psc file as you expect  by drawing the properties of the system in the edit window.Construct all the bundles of the system, then choose the System Lifeline (Enviornment Lifeline) to rename them.
+### Step 2:Drawing the bundles
+Designing the .psc file as you expect by drawing the properties of the system in the edit window.
+ All the bundles of the system are constructed, then the System Lifeline (Enviornment Lifeline) are renamed.
 
 ![ Figure 3 draw the bundles with lifeline](https://raw.githubusercontent.com/QXL4515/image/master/3.png)
 ### Step3:Connect the bundles with messages
