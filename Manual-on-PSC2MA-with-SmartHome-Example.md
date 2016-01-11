@@ -10,8 +10,6 @@ Let’s open the application and create a new project to save the .psc file, her
 
 ![ Figure 1 new a application](https://raw.githubusercontent.com/QXL4515/image/master/1.png)
 
-%![ Figure 2 new a psc file named SmartHome](https://raw.githubusercontent.com/QXL4515/image/master/2.png)
-
 ### Step 2: Drawing the bundles
 
 Designing the .psc file as you expect by drawing the properties of the system in the edit window.
