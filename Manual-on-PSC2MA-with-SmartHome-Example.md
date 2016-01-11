@@ -2,7 +2,7 @@
 
 
 ## Manual on PSC2MA with SmartHome Example               
-This manual is about how to use the PSC2MA tool we have developed to automatically generate monitors called Multi--valued Automata (MA) for OSGi applications. We are going to show you step by step on how to generate a MA basied on the .psc file you have designed, and to generate the AOP codes with the MA created before. The manual is structured as follows : Step 1 to step 2 describe how to draw a .psc file; Step 3 is the operation to generate MA; Step 4 transforms the MA into AspectJ codes.
+This manual is about how to use the PSC2MA tool we have developed to automatically generate monitors called Multi--valued Automata (MA) for OSGi applications. We are going to show you step by step on how to generate a MA basied on the .psc file you have designed, and to generate the AOP codes with the MA created before. The manual is structured as follows : Step 1 to step 5 describe how to draw a .psc file; Step 6 is the operation to generate MA; Step 7 transforms the MA into AspectJ codes.
 
 ### Step 1: Creating a project file
 
@@ -11,32 +11,39 @@ Let’s open the application and create a new project to save the .psc file, her
 ![ Figure 1 new a application](https://raw.githubusercontent.com/QXL4515/image/master/1.png)
 
 ![ Figure 2 new a psc file named SmartHome](https://raw.githubusercontent.com/QXL4515/image/master/2.png)
-### Step 2:Drawing the bundles
+
+### Step 2: Drawing the bundles
+
 Designing the .psc file as you expect by drawing the properties of the system in the edit window.
- All the bundles of the system are constructed, then the System Lifeline (Enviornment Lifeline) are renamed.
+ All the bundles of the system are constructed, then the system Lifeline (enviornment Lifeline) are renamed.
 
 ![ Figure 3 draw the bundles with lifeline](https://raw.githubusercontent.com/QXL4515/image/master/3.png)
-### Step3:Connect the bundles with messages
-Use the messages exchanged between bundles to connect each other.Here we take the first message from Air to SensorOfPM25 for instance.You can choose the message type : enviroment or system. Then click on the source lifeline(Air) and the target lifeline(SensorOfPM25) to complete a message.
+
+### Step 3: Connecting the bundles with messages
+
+Using the messages exchanged among bundles to connect each other.
+Here as an example we take the first message from Air to SensorOfPM25. You can choose the message type. 
+Then clicking on the source lifeline(Air) and the target lifeline(SensorOfPM25) to complete a message.
 
 ![ Figure 4 connect bundles with messages](https://raw.githubusercontent.com/QXL4515/image/master/4.png)
 
-Next, select the message line you have constructed and complete the message information in the properties view(the content of Para should be separated by ";"). On the top of the view is sending method of this message , after that is the receiving method of the receive bundle. This receiving bundle is a html page , consequently the receiving method is empty. The information you have set will be synchronously displayed in the edit view. 
+Next, selecting the message line you have constructed and completing the message information in the properties view( the content of Para should be separated by ";"). On the top of the view is sending method of this message, after that is the receiving method of the receive bundle. The information you have set will be synchronously displayed in the edit view. 
 
 ![ Figure 5 properties of the message](https://raw.githubusercontent.com/QXL4515/image/master/5.png)
 
-Repeat the flow mentioned above you can finish the deployment of properties of the system.
+Repeating the flow mentioned above you can finish the drawing of properties of smart home example.
 
 
-### Step4:Add constrains to message
-In this step, you can add specific constrains to the message which should be confined strictly. Choose the suitable constraint tool, then click on the target message and fill the form pop up.(the blank constraint and reset is for future use)
+### Step 4: Adding constrains to message
+
+In this step, you can add specific constrains to the message which should be confined strictly. Choosing the suitable constraint tool, then clicking on the target message and filling the form pop up.(the blank constraint and reset is for future use)
 
 ![ Figure 6 set contraint for message](https://raw.githubusercontent.com/QXL4515/image/master/6.png)
 
 
 ![ Figure 7 messages with contrains](https://raw.githubusercontent.com/QXL4515/image/master/7.png)
 
-### Step5:Complete PSC specification by adding operators 
+### Step 5: Completing PSC specification by adding operators 
 In this step, you can add operators to a set of specific messages. Choose the operator tool and complete the form of pop above.
 
 ![ Figure 8 set operator for message](https://raw.githubusercontent.com/QXL4515/image/master/8.png)
@@ -45,15 +52,17 @@ In this step, you can add operators to a set of specific messages. Choose the op
 
 After that you can see operator symbol in the view, then resize and drag to suitable position according to your requirements.
 
-### Step6:Generate Multi-Valued Automata
+### Step 6: Generating MAs
 Before you transform your .psc file into Multi-Valued Automata, the save operation is necessary (crtl +s or the save button on toolbar). Then you can choose the menu Transfer (T) on the menu bar and select the selection called ‘PSC to Multi-Valued Automata’. Finally the results will be displayed in the Multi-Valued Automata view, simultaneously the time of this process took show in the console view.
 
 ![ Figure 10 the final psc and the Multi-Valued Automata of the SmartHome](https://raw.githubusercontent.com/QXL4515/image/master/10.png)
 
 
 ![ Figure 11 part of the whole Multi-Valued Automata of the SmartHome](https://raw.githubusercontent.com/QXL4515/image/master/11.png)
-### Step7:Generate the Aop codes
-Finally, we will transform the Multi-Valued Automata into our AOP codes. By the way, the given Multi-Valued Automata is able to directly transfer to AOP codes rather than have to start from drawing the psc step by step. This operator is like the operator transforming psc to Multi-Valued Automata. Choosing the menu Transfer (T) on the menu bar and select the selection called ‘MA to AOP’. The results will exhaust in console where ever display the time taken by geting Multi-Valued Automata from PSC. 
+
+### Step 7: Generating the AOP codes
+
+Finally, we will transform the MA into our AOP codes. By the way, the given Multi-Valued Automata is able to directly transfer to AOP codes rather than have to start from drawing the psc step by step. This operator is like the operator transforming psc to Multi-Valued Automata. Choosing the menu Transfer (T) on the menu bar and select the selection called ‘MA to AOP’. The results will exhaust in console where ever display the time taken by geting Multi-Valued Automata from PSC. 
 
 ![ Figure 12 generate AOP](https://raw.githubusercontent.com/QXL4515/image/master/12.png)
 
